@@ -1,19 +1,21 @@
 You can act on changes observed from Abode by using the following setup:
 
-# Automation
+# Rule Machine
 
 ## Triggering from an Abode change
 
-1. For Trigger, select **Capability Custom Attribute**
-1. Select device: *your device name*
+1. For Trigger, select **Custom Attribute**
+1. Select device: _your Abode device_
 
 You can then create any comparison you like. For example:
 
 ![](https://github.com/jorhett/hubitat-abode/blob/master/images/rule-machine-abode-gatewaymode.png)
 
-## Triggering based on whether Abode is armed
+# Mode Manager
 
-There is a switch named your device name with **-isArmed** appended. You can make use of that switch for things like Mode Manager's *return from Away* functionality.
+## Return from Away when Abode is disarmed
+
+There is a switch named your device name with **-isArmed** appended. You can make use of that switch for things like Mode Manager's _Return from Away_ functionality.
 
 1. Open the **Mode Manager** app
 1. Click on **Set mode with switches**

@@ -1,9 +1,11 @@
 One of the most useful features provided this driver is to update the Hubitat Mode to reflect the Abode alarm state.
 
-> This page covers how to adjust the mode based on Abode status. For information on creating and using Hubitat modes, see Hubitat's documentation:
-> * [Hubitat Modes](https://docs.hubitat.com/index.php?title=Modes)
-> * [Mode Manager](https://docs.hubitat.com/index.php?title=Mode_Manager)
-> * [How to Set Modes and Use Hubitat Mode Manager](https://www.youtube.com/watch?v=dQ9oRZxynAs)
+## Hubitat Modes
+
+This page covers how to adjust the mode based on Abode status. For information on creating and using Hubitat modes, see Hubitat's documentation:
+* [Hubitat Modes](https://docs.hubitat.com/index.php?title=Modes) documentation
+* [Mode Manager](https://docs.hubitat.com/index.php?title=Mode_Manager) documentation
+* [How to Set Modes and Use Hubitat Mode Manager](https://www.youtube.com/watch?v=dQ9oRZxynAs) - Video training
 
 ## Update Hubitat mode when Abode is armed Away
 
@@ -28,7 +30,6 @@ It will look like the following:
 
 ![](https://github.com/jorhett/hubitat-abode/blob/master/images/mode-manager-return-from-away.png)
 
-# Hubitat Mode Documentation
 
 
 

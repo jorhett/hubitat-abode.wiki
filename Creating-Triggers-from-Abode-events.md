@@ -11,6 +11,16 @@ You can then create any comparison you like. For example:
 
 ![](https://github.com/jorhett/hubitat-abode/blob/master/images/rule-machine-abode-gatewaymode.png)
 
+# Triggers from Events
+
+If you enable forwarding of Abode events to Hubitat as shown below...
+
+![](https://github.com/jorhett/hubitat-abode/blob/master/images/preferences.png)
+
+..then you can create Rules that trigger based on any of the forwarded events. Some examples are shown below:
+
+![](https://github.com/jorhett/hubitat-abode/blob/master/images/events.png)
+
 # Mode Manager
 
 ## Return from Away when Abode is disarmed

@@ -12,7 +12,7 @@ The driver cannot respond to a prompt about faulty devices.
 Follow Hubitat's instructions for adding new driver code: [How to Install Custom Drivers](https://docs.hubitat.com/index.php?title=How_to_Install_Custom_Drivers)
 
 Enter the URL for the latest release, currently
-https://raw.githubusercontent.com/jorhett/hubitat-abode/v0.6.1/AbodeAlarm.groovy 
+https://raw.githubusercontent.com/jorhett/hubitat-abode/v0.6.2/AbodeAlarm.groovy 
 
 ## Login
 

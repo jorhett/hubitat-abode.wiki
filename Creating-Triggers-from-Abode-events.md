@@ -12,12 +12,16 @@ You can then create any comparison you like. For example:
 ![](https://github.com/jorhett/hubitat-abode/blob/master/images/rule-machine-abode-gatewaymode.png)
 
 # Triggers from Events
-
 If you enable forwarding of Abode events to Hubitat as shown below...
 
 ![](https://github.com/jorhett/hubitat-abode/blob/master/images/preferences.png)
 
-..then you can create Rules that trigger based on any of the forwarded events. Some examples are shown below:
+...then you should be able to consume these events in other applications (including MakerAPI) to do with as you please utilizing an event subscription as documented at
+https://docs.hubitat.com/index.php?title=App_Status#Event_Subscriptions.
+
+**This doesn't appear to be working as expected, we are trying to figure that out. At this time only changes to `isLoggedIn` and `gatewayMode` are available from other applications.**
+
+Some example events that can be forwarded are shown below:
 
 ![](https://github.com/jorhett/hubitat-abode/blob/master/images/events.png)
 

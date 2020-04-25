@@ -11,8 +11,21 @@ The driver cannot respond to a prompt about faulty devices.
 
 Follow Hubitat's instructions for adding new driver code: [How to Install Custom Drivers](https://docs.hubitat.com/index.php?title=How_to_Install_Custom_Drivers)
 
-Enter the URL for the latest release, currently
-https://raw.githubusercontent.com/jorhett/hubitat-abode/v0/AbodeAlarm.groovy 
+* Enter the URL for the latest release, currently
+https://raw.githubusercontent.com/jorhett/hubitat-abode/v1/AbodeAlarm.groovy 
+
+Create an Abode device
+
+1. On the **Devices** page, click **+ Add Virtual Device**
+2. Fill out these values:
+    Device Name: _the model of your Abode alarm_
+    Label: your friendly name for the alarm
+    Type: scroll down to the bottom and select *Abode Alarm*
+
+It should look like this:
+![](https://github.com/jorhett/hubitat-abode/blob/master/images/create-device.png)
+
+3. Click **Save Device**
 
 ## Login
 

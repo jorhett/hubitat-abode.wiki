@@ -9,12 +9,22 @@ The driver cannot respond to a prompt about faulty devices.
 
 ## Install the driver
 
+### With Hubitat Package Manager
+
+* Open the Hubitat Package Manager app
+* Click **Install**
+* Click **Browse by Tags**
+* Select **Alarm Systems**
+* Choose **Abode Alarm**
+
+### Without package manager
+
 Follow Hubitat's instructions for adding new driver code: [How to Install Custom Drivers](https://docs.hubitat.com/index.php?title=How_to_Install_Custom_Drivers)
 
 * Enter the URL for the latest release, currently
 https://raw.githubusercontent.com/jorhett/hubitat-abode/v1/AbodeAlarm.groovy 
 
-Create an Abode device
+## Create an Abode device
 
 1. On the **Devices** page, click **+ Add Virtual Device**
 2. Fill out these values:
